@@ -4,8 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <script src="script.js"></script>
+    <div class="container">
+            <h1>Your Task List</h1>
+            <form action="">
+                <input id="task-input" name="task-input" type="text" placeholder="Add a new task..." aria-label="Add a new Task">
+                <button id="add-btn">Add Task</button>
+            </form>
+
+            <h2>Filter through your tasks</h2>
+            <div class="button-container">
+                <button id="all-tasks">Show All Tasks</button>
+                <button id="active-tasks">Show Active Tasks</button>
+                <button id="completed-tasks">Show Completed tasks</button>
+            </div>
+            <h2>Task List</h2>
+            <div id="task-list"></div>
+            <p id="count-incomplete">Incomplete tasks remaining: 0</p>
+    </div>
+    <script src="script.js" type="module"></script>
 </body>
 </html>
